@@ -1,0 +1,107 @@
+/* =====================================================================
+   Kutubxona — Bootstrap 5 mavzusi (1-2-mustaqil ishdagi dizayn bilan bir xil)
+   ===================================================================== */
+:root {
+  --bs-primary: #7a5a1e; --bs-primary-rgb: 122, 90, 30;
+  --bs-link-color: #7a5a1e; --bs-link-color-rgb: 122, 90, 30;
+  --bs-link-hover-color: #5a4115; --bs-link-hover-color-rgb: 90, 65, 21;
+  --bs-body-bg: #f7f2ea; --bs-body-color: #2e2318;
+  --bs-secondary-color: #7b6a58; --bs-border-color: #e4d9c8;
+  --bs-body-font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bs-border-radius: 0.6rem;
+  --kt-serif: "Playfair Display", Georgia, serif;
+  --kt-espresso: #2a1f16; --kt-gold: #d9a441;
+}
+[data-bs-theme="dark"] {
+  --bs-body-bg: #17120d; --bs-body-color: #eadfce;
+  --bs-secondary-color: #b9a88f; --bs-border-color: #3a2f23;
+  --bs-primary: #d9a441; --bs-primary-rgb: 217, 164, 65;
+  --bs-link-color: #e0b45c; --bs-link-color-rgb: 224, 180, 92;
+  --bs-link-hover-color: #f0c978; --bs-link-hover-color-rgb: 240, 201, 120;
+  --bs-tertiary-bg: #221a12; --bs-body-bg-rgb: 23, 18, 13;
+}
+[data-bs-theme="dark"] .bg-body { background-color: #1e1710 !important; }
+[data-bs-theme="dark"] .card { background-color: #1e1710; }
+[data-bs-theme="dark"] .btn-primary { --bs-btn-color: #1b140c; --bs-btn-bg: #d9a441; --bs-btn-border-color: #d9a441; --bs-btn-hover-bg: #e8b95c; --bs-btn-hover-border-color: #e8b95c; --bs-btn-hover-color: #1b140c; --bs-btn-active-bg: #f0c978; --bs-btn-active-color: #1b140c; }
+[data-bs-theme="dark"] .btn-outline-primary { --bs-btn-color: #e0b45c; --bs-btn-border-color: #d9a441; --bs-btn-hover-bg: #d9a441; --bs-btn-hover-color: #1b140c; --bs-btn-active-bg: #d9a441; --bs-btn-active-color: #1b140c; }
+[data-bs-theme="dark"] .text-bg-primary { color: #1b140c !important; background-color: #d9a441 !important; }
+[data-bs-theme="dark"] .text-bg-light { color: #eadfce !important; background-color: #2a2018 !important; }
+[data-bs-theme="dark"] .page-link { background-color: #1e1710; }
+
+h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display-5, .display-6, .navbar-brand, .font-serif { font-family: var(--kt-serif); }
+
+.btn-primary { --bs-btn-bg: #7a5a1e; --bs-btn-border-color: #7a5a1e; --bs-btn-hover-bg: #5a4115; --bs-btn-hover-border-color: #5a4115; --bs-btn-active-bg: #4d370f; --bs-btn-active-border-color: #4d370f; --bs-btn-disabled-bg: #7a5a1e; --bs-btn-disabled-border-color: #7a5a1e; }
+.btn-outline-primary { --bs-btn-color: #7a5a1e; --bs-btn-border-color: #7a5a1e; --bs-btn-hover-bg: #7a5a1e; --bs-btn-hover-border-color: #7a5a1e; --bs-btn-active-bg: #7a5a1e; --bs-btn-active-border-color: #7a5a1e; }
+.text-bg-primary { background-color: #7a5a1e !important; }
+.form-control:focus, .form-select:focus, .form-check-input:focus, .form-range:focus { border-color: #b08a45; box-shadow: 0 0 0 .25rem rgba(122, 90, 30, .2); }
+.form-check-input:checked, .form-range::-webkit-slider-thumb { background-color: #7a5a1e; border-color: #7a5a1e; }
+.nav-pills .nav-link.active, .list-group-item.active, .dropdown-item.active, .page-item.active .page-link { background-color: #7a5a1e; border-color: #7a5a1e; color: #fff; }
+.page-link { color: #7a5a1e; }
+.nav-tabs .nav-link { color: var(--bs-secondary-color); }
+.nav-tabs .nav-link.active { color: #7a5a1e; font-weight: 600; }
+[data-bs-theme="dark"] .nav-tabs .nav-link.active { color: #e0b45c; }
+.progress-bar { background-color: #7a5a1e; }
+[data-bs-theme="dark"] .progress-bar { background-color: #d9a441; }
+
+.bg-espresso { background-color: var(--kt-espresso) !important; }
+.text-gold { color: var(--kt-gold) !important; }
+.text-star { color: #e0a526; }
+.shadow-book { box-shadow: 0 14px 30px -14px rgba(42, 31, 22, .55); }
+.eyebrow { font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 600; color: var(--bs-primary); }
+.min-w-0 { min-width: 0; }
+main { min-height: 70vh; }
+.hero-img { height: 380px; object-fit: cover; }
+@media (max-width: 767px) { .hero-img { height: 260px; } }
+
+.book-card { transition: transform .2s ease, box-shadow .2s ease; }
+.book-card:hover { transform: translateY(-4px); box-shadow: 0 1rem 2rem -1rem rgba(42, 31, 22, .4) !important; }
+
+/* Sevimlilar tugmasi */
+.fav-btn { width: 2.1rem; height: 2.1rem; padding: 0; display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
+.fav-btn.btn-lg { width: auto; height: auto; padding: .5rem .9rem; border-radius: var(--bs-border-radius) !important; }
+.fav-btn.pop { animation: pop .35s ease; }
+@keyframes pop { 0% { transform: scale(1); } 50% { transform: scale(1.35); } 100% { transform: scale(1); } }
+
+/* Jonli qidiruv natijalari */
+.live-results { z-index: 1050; max-height: 360px; overflow-y: auto; min-width: 280px; }
+.live-results img { width: 34px; height: 50px; object-fit: cover; border-radius: 4px; }
+@media (min-width: 1200px) { #navSearch { width: 170px; } }
+.navbar .nav-link, .navbar .btn { white-space: nowrap; }
+[data-bs-theme="dark"] .navbar { --bs-navbar-color: #cdbfa8; --bs-navbar-hover-color: #fff; --bs-navbar-active-color: #f0c978; --bs-navbar-brand-color: #f0e6d6; }
+[data-bs-theme="dark"] .navbar .nav-link.active { color: #f0c978; }
+
+/* Interaktiv yulduzchalar (CSS: tanlanganigacha yorug'; JS: izoh qo'shadi) */
+.star-input { display: inline-flex; flex-direction: row-reverse; justify-content: flex-end; gap: .15rem; }
+.star-input input { position: absolute; opacity: 0; pointer-events: none; }
+.star-input label { font-size: 1.8rem; cursor: pointer; color: var(--bs-border-color); transition: color .15s, transform .15s; margin: 0; }
+.star-input label:hover, .star-input label:hover ~ label, .star-input input:checked ~ label { color: #e0a526; }
+.star-input label:hover { transform: scale(1.15); }
+.star-input input:focus-visible + label { outline: 2px solid var(--bs-primary); border-radius: 4px; }
+
+/* Parol qoidalari */
+.pw-rules li { color: var(--bs-secondary-color); }
+.pw-rules li.ok { color: #198754; }
+.pw-rules li.ok i::before { content: "\f26a"; }  /* bi-check-circle-fill */
+
+/* Katalog: ro'yxat ko'rinishi (JS #6) */
+.books-grid.list-view { --bs-gutter-y: .75rem; }
+.books-grid.list-view > .col { flex: 0 0 100%; max-width: 100%; width: 100%; }
+.books-grid.list-view .book-card { flex-direction: row; align-items: stretch; }
+.books-grid.list-view .book-card > .position-relative { width: 90px; flex-shrink: 0; }
+.books-grid.list-view .book-card .card-body { display: flex; flex-direction: column; justify-content: center; }
+
+/* Yuklanayotgan natijalar */
+#results { transition: opacity .15s; }
+#results.loading { opacity: .45; pointer-events: none; }
+
+/* Tepaga qaytish tugmasi */
+#toTop { position: fixed; right: 1.25rem; bottom: 1.25rem; width: 2.8rem; height: 2.8rem; z-index: 1040; }
+
+.avatar { width: 84px; height: 84px; border-radius: 50%; background: var(--bs-primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; font-family: var(--kt-serif); }
+[data-bs-theme="dark"] .avatar { color: #1b140c; }
+
+th[data-sort] { cursor: pointer; user-select: none; }
+th[data-sort]:hover { text-decoration: underline; }
+tr.fade-out { opacity: 0; transition: opacity .35s; }
+.review-item.flash { animation: flashbg 1.6s ease; }
+@keyframes flashbg { from { background: rgba(217, 164, 65, .35); } to { background: transparent; } }
